@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linguist AI - Visual Translator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.9.6/lottie.min.js"></script>
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <header>
+        <div class="logo">Linguist<span>AI</span></div>
+    </header>
+
+    <main>
+        <!-- Hero / Upload Section -->
+        <section id="upload-section" class="card glass">
+            <h1>Translate Posters Instantly</h1>
+            <p>Upload a Tamil poster, and we'll reconstruct it in English using Gemini 2.5 AI.</p>
+            
+            <div class="drop-zone" id="drop-zone">
+                <div class="icon-container">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" class="upload-icon">
+                        <path d="M12 16L12 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M9 11L12 8 15 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M8 16H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Drag & Drop or Click to Upload</h3>
+                <p class="subtext">Supports JPG, PNG (Max 10MB)</p>
+                <input type="file" id="file-input" accept="image/*" hidden>
+            </div>
+        </section>
+
+        <!-- Progress Section -->
+        <section id="processing-section" class="card glass hidden">
+            <div class="loader-container" id="lottie-loader"></div>
+            <h2 id="status-text">Analyzing Image...</h2>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="steps">
+                <span class="step active">OCR</span>
+                <span class="step">Translate</span>
+                <span class="step">Reconstruct</span>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result-section" class="hidden">
+            <div class="comparison-container">
+                <div class="image-card">
+                    <h3>Original</h3>
+                    <img id="original-img" src="" alt="Original Poster">
+                </div>
+                
+                <div class="arrow">→</div>
+
+                <div class="image-card premium">
+                    <h3>Translated</h3>
+                    <img id="translated-img" src="" alt="Translated Poster">
+                    <a id="download-btn" href="#" download class="btn-download">Download</a>
+                </div>
+            </div>
+            
+            <button class="btn-reset" onclick="location.reload()">Translate Another</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

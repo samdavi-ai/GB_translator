@@ -1,0 +1,14 @@
+# Generated files
+output/
+output_docs/
+output_poster/
+translated_xml/
+__pycache__/
+*.pyc
+.env
+.venv
+node_modules/
+.vscode/
+server.zip
+*.log
+translator/

@@ -1,0 +1,100 @@
+```xml
+<document background_color="#FFFFFF" width="1280" height="905">
+  <line id="1" lang="ta" x="173" y="31" width="400" height="24" font_color="#000000" font_size="20" font_weight="normal">
+    <source>இயேசு விடுவிக்கிறார் வாலிபர் ஊழியம் நடத்தும்</source>
+    <translation>Jesus Redeems Youth Ministry Presents</translation>
+  </line>
+  <line id="2" lang="en" x="38" y="102" width="98" height="10" font_color="#FFFFFF" font_size="8" font_weight="normal">
+    <source>JESUS REDEEMS MINISTRIES</source>
+    <translation>JESUS REDEEMS MINISTRIES</translation>
+  </line>
+  <line id="3" lang="ta" x="173" y="65" width="402" height="145" font_color="#FFFFFF" font_size="140" font_weight="bold">
+    <source>வாலிபர்</source>
+    <translation>Youth</translation>
+  </line>
+  <line id="4" lang="ta" x="825" y="127" width="245" height="18" font_color="#FFFFFF" font_size="16" font_weight="normal">
+    <source>“அக்கினியை பரவச் செய்யுங்கள்”</source>
+    <translation>"Spread the fire"</translation>
+  </line>
+  <line id="5" lang="ta" x="411" y="223" width="402" height="69" font_color="#FFFFFF" font_size="65" font_weight="bold">
+    <source>எழுப்புதல் கூடுகை</source>
+    <translation>Revival Meeting</translation>
+  </line>
+  <line id="6" lang="ta" x="85" y="285" width="248" height="38" font_color="#333333" font_size="35" font_weight="bold">
+    <source>உன் பட்டணத்தின்</source>
+    <translation>Of your city</translation>
+  </line>
+  <line id="7" lang="ta" x="85" y="323" width="280" height="60" font_color="#D92B6B" font_size="55" font_weight="bold">
+    <source>நிலை என்ன?</source>
+    <translation>What is the state?</translation>
+  </line>
+  <line id="8" lang="ta" x="85" y="390" width="345" height="38" font_color="#333333" font_size="35" font_weight="bold">
+    <source>நீ அன்பு வைத்த இயேசுவை</source>
+    <translation>The Jesus you love</translation>
+  </line>
+  <line id="9" lang="ta" x="85" y="428" width="300" height="60" font_color="#D92B6B" font_size="55" font_weight="bold">
+    <source>அறிவித்தாயா?</source>
+    <translation>Have you proclaimed?</translation>
+  </line>
+  <line id="10" lang="en" x="320" y="330" width="120" height="100" font_color="#000000" font_size="100" font_weight="bold">
+    <source>18</source>
+    <translation>18</translation>
+  </line>
+  <line id="11" lang="ta" x="450" y="350" width="120" height="40" font_color="#D92B6B" font_size="40" font_weight="bold">
+    <source>ஏப்ரல்</source>
+    <translation>April</translation>
+  </line>
+  <line id="12" lang="ta" x="410" y="400" width="150" height="30" font_color="#000000" font_size="28" font_weight="normal">
+    <source>சனிக்கிழமை</source>
+    <translation>Saturday</translation>
+  </line>
+  <line id="13" lang="en" x="340" y="440" width="80" height="25" font_color="#808080" font_size="22" font_weight="normal">
+    <source>2020</source>
+    <translation>2020</translation>
+  </line>
+  <line id="14" lang="ta" x="170" y="550" width="350" height="50" font_color="#000000" font_size="45" font_weight="bold">
+    <source>மாலை 5 மணி முதல்</source>
+    <translation>Evening 5 PM onwards</translation>
+  </line>
+  <line id="15" lang="ta" x="170" y="630" width="350" height="50" font_color="#000000" font_size="45" font_weight="bold">
+    <source>இரவு 8 மணி வரை</source>
+    <translation>Until 8 PM at night</translation>
+  </line>
+  <line id="16" lang="ta" x="460" y="650" width="200" height="30" font_color="#333333" font_size="25" font_weight="normal">
+    <source>செய்தியும், ஜெபமும்</source>
+    <translation>Message and Prayer</translation>
+  </line>
+  <line id="17" lang="ta" x="460" y="680" width="350" height="60" font_color="#D92B6B" font_size="55" font_weight="bold">
+    <source>சகோ. சாம் ஜெபராஜ்</source>
+    <translation>Bro. Sam Jebaraj</translation>
+  </line>
+  <line id="18" lang="en" x="840" y="460" width="100" height="20" font_color="#FFFFFF" font_size="18" font_weight="normal">
+    <source>Madhavaram</source>
+    <translation>Madhavaram</translation>
+  </line>
+  <line id="19" lang="en" x="840" y="720" width="100" height="20" font_color="#000000" font_size="18" font_weight="normal">
+    <source>Thiruvika nagar</source>
+    <translation>Thiruvika nagar</translation>
+  </line>
+  <line id="20" lang="ta" x="180" y="800" width="180" height="25" font_color="#333333" font_size="22" font_weight="normal">
+    <source>அன்புடன் அழைக்கும்</source>
+    <translation>Lovingly invites</translation>
+  </line>
+  <line id="21" lang="ta" x="180" y="830" width="300" height="40" font_color="#D92B6B" font_size="35" font_weight="bold">
+    <source>சகோ. மோகன் சி. லாசரஸ்</source>
+    <translation>Bro. Mohan C. Lazarus</translation>
+  </line>
+  <line id="22" lang="ta" x="410" y="800" width="450" height="30" font_color="#FFFFFF" font_size="28" font_weight="bold">
+    <source>இடம்: FES பள்ளி, முத்தமிழ் நகர்,</source>
+    <translation>Venue: FES School, Muthamizh Nagar,</translation>
+  </line>
+  <line id="23" lang="ta" x="410" y="835" width="200" height="30" font_color="#FFFFFF" font_size="28" font_weight="bold">
+    <source>கொடுங்கையூர்.</source>
+    <translation>Kodungaiyur.</translation>
+  </line>
+  <line id="24" lang="ta" x="410" y="880" width="450" height="25" font_color="#000000" font_size="22" font_weight="normal">
+    <source>தொடர்புக்கு: 9442885315 / 9840397736</source>
+    <translation>For contact: 9442885315 / 9840397736</translation>
+  </line>
+</document>
+```

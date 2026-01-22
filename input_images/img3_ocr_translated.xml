@@ -1,0 +1,64 @@
+```xml
+<document>
+  <line id="1" lang="ta" x="30" y="482" width="790" height="25">
+    <source>உங்கள் குடும்பத்திற்காக ஜெபிக்க வேண்டிய முக்கியமான ஜெபக் குறிப்புகளை இங்கே எழுதவும்</source>
+    <translation>Please write your important prayer points for your family here</translation>
+  </line>
+  <line id="2" lang="en" x="30" y="513" width="371" height="19">
+    <source>Point out your prayer requirements here</source>
+    <translation>Point out your prayer requirements here</translation>
+  </line>
+  <line id="3" lang="ta" x="65" y="555" width="310" height="40">
+    <source>1. சொந்த வீட்டுக்காக</source>
+    <translation>1. For our own house</translation>
+  </line>
+  <line id="4" lang="en" x="65" y="605" width="580" height="40">
+    <source>2. J realty company - கான ஜெபம்</source>
+    <translation>2. J realty company - prayer for</translation>
+  </line>
+  <line id="5" lang="ta" x="65" y="649" width="383" height="40">
+    <source>3. பிள்ளைகளின் படிப்பிற்காக</source>
+    <translation>3. For the children's studies</translation>
+  </line>
+  <line id="6" lang="ta" x="65" y="694" width="705" height="45">
+    <source>4. குடும்பத்திலுள்ள அனைவருக்கும் ஜெபம்</source>
+    <translation>4. Prayer for everyone in the family</translation>
+  </line>
+  <line id="7" lang="ta" x="65" y="744" width="760" height="45">
+    <source>5. எங்களுக்கு வரவேண்டிய பணத்திற்காக ஜெபம்</source>
+    <translation>5. Prayer for the money that is due to us</translation>
+  </line>
+  <line id="8" lang="ta" x="65" y="794" width="701" height="45">
+    <source>6. மனைவியின் பலவீனத்திற்க்கான ஜெபம் (சரீரம்)</source>
+    <translation>6. Prayer for my wife's weakness (body/health)</translation>
+  </line>
+  <line id="9" lang="ta" x="65" y="845" width="530" height="45">
+    <source>7. புதிய கடை வைப்பதற்காக ஜெபம்</source>
+    <translation>7. Prayer to set up a new shop</translation>
+  </line>
+  <line id="10" lang="ta" x="65" y="890" width="675" height="45">
+    <source>8. புதிய தொழில் தொடங்குவதற்காக ஜெபம்</source>
+    <translation>8. Prayer to start a new business</translation>
+  </line>
+  <line id="11" lang="en" x="65" y="937" width="580" height="48">
+    <source>9. நகை கடனுக்காக ஜெபம் (Jeweles)</source>
+    <translation>9. Prayer for the jewel loan (Jewels)</translation>
+  </line>
+  <line id="12" lang="ta" x="63" y="990" width="947" height="45">
+    <source>10. என் மூத்த பையன் +2 வில் நன்றாக மார்க் எடுக்கனும்</source>
+    <translation>10. My elder son should get good marks in his +2 exams.</translation>
+  </line>
+  <line id="13" lang="ta" x="63" y="1035" width="872" height="45">
+    <source>11. (மருத்துவம்) மூத்த பையனின் விளையாட்டிலும் நன்றாக வரவேண்டும்</source>
+    <translation>11. (For Medicine) and my elder son should also do well in sports.</translation>
+  </line>
+  <line id="14" lang="ta" x="63" y="1080" width="940" height="48">
+    <source>12. எனது இளைய மகன் நன்றாக சாப்பிடனும், ஞானம் பெருக வேண்டும்</source>
+    <translation>12. My younger son should eat well, and his wisdom should increase.</translation>
+  </line>
+  <line id="15" lang="ta" x="63" y="1132" width="725" height="45">
+    <source>13. கடன் இல்லாத வாழ்க்கை வாழ வேண்டும்.</source>
+    <translation>13. We should live a life free of debt.</translation>   
+  </line>
+</document>
+```

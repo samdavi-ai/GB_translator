@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article>
+    <front>
+        <metadata>
+            <source>poster_translation</source>
+            <original_file>image_772cf6.jpg</original_file>
+            <language>en</language>
+        </metadata>
+    </front>
+    <body>
+        <page width="1240" height="874">
+            <!-- Top Header Small Text -->
+            <textregion id="T1" type="header">
+                <coords points="300,30 940,60"/>
+                <content>Conducted by Jesus Redeems Ministries Youth Ministry</content>
+            </textregion>
+
+            <!-- Main Title (Big Pink Box) -->
+            <textregion id="T2" type="heading">
+                <coords points="130,70 570,220"/>
+                <content>YOUTH</content>
+            </textregion>
+
+            <!-- Matchstick Quote (Top Right) -->
+            <textregion id="T3" type="caption">
+                <coords points="830,110 980,130"/>
+                <content>"Spread the Fire"</content>
+            </textregion>
+
+            <!-- Subtitle (Purple Box) -->
+            <textregion id="T4" type="heading">
+                <coords points="420,230 850,300"/>
+                <content>REVIVAL GATHERING</content>
+            </textregion>
+
+            <!-- Slanted Questions (Left Side) -->
+            <textregion id="T5" type="question_primary">
+                <coords points="50,330 300,400"/>
+                <content>What is the condition of your city?</content>
+            </textregion>
+
+            <textregion id="T6" type="question_secondary">
+                <coords points="50,410 320,480"/>
+                <content>Did you proclaim the Jesus you love?</content>
+            </textregion>
+
+            <!-- Date Section (Center) -->
+            <textregion id="T7" type="date_day">
+                <coords points="330,360 410,480"/>
+                <content>18</content>
+            </textregion>
+
+            <textregion id="T8" type="date_month">
+                <coords points="420,370 550,420"/>
+                <content>April</content>
+            </textregion>
+
+            <textregion id="T9" type="date_weekday">
+                <coords points="420,430 600,480"/>
+                <content>Saturday 2020</content>
+            </textregion>
+
+            <!-- Time Section -->
+            <textregion id="T10" type="time_start">
+                <coords points="150,560 450,620"/>
+                <content>Evening 5 PM onwards</content>
+            </textregion>
+
+            <textregion id="T11" type="time_end">
+                <coords points="150,650 450,710"/>
+                <content>Until Night 8 PM</content>
+            </textregion>
+
+            <!-- Speaker 1 (Right Side) -->
+            <textregion id="T12" type="speaker_role">
+                <coords points="480,650 650,680"/>
+                <content>Message &amp; Prayer</content>
+            </textregion>
+
+            <textregion id="T13" type="speaker_name">
+                <coords points="480,690 800,750"/>
+                <content>Bro. Sam Jeparaj</content>
+            </textregion>
+
+            <!-- Speaker 2 (Bottom Left) -->
+            <textregion id="T14" type="host_role">
+                <coords points="180,860 350,890"/>
+                <content>With love inviting</content>
+            </textregion>
+
+            <textregion id="T15" type="host_name">
+                <coords points="120,900 380,940"/>
+                <content>Bro. Mohan C. Lazarus</content>
+            </textregion>
+
+            <!-- Venue (Bottom Purple Box) -->
+            <textregion id="T16" type="location">
+                <coords points="400,800 830,880"/>
+                <content>Venue: FES School, Muthamizh Nagar, Kodungaiyur.</content>
+            </textregion>
+
+            <!-- Contact Info (Bottom Footer) -->
+            <textregion id="T17" type="contact">
+                <coords points="400,940 800,970"/>
+                <content>Contact: 9442885315 / 9840397736</content>
+            </textregion>
+
+            <!-- Map Labels (Already English but included for completeness) -->
+            <textregion id="T18" type="map_label">
+                <coords points="880,450 960,470"/>
+                <content>Madhavaram</content>
+            </textregion>
+
+            <textregion id="T19" type="map_label">
+                <coords points="900,740 980,770"/>
+                <content>Thiruvika nagar</content>
+            </textregion>
+        </page>
+    </body>
+</article>

@@ -1,0 +1,70 @@
+```xml
+<document background_color="#f3f3f3" width="1089" height="768">
+  <line id="1" lang="ta" x="10" y="10" width="300" height="30" font_color="#000000" font_size="12" font_weight="normal">
+    <source>இயேசு விடுவிக்கிறார் வாலிபர் ஊழியம் நடத்தும்</source>
+    <translation>Jesus Redeems Youth Ministry Conducts</translation>
+  </line>
+  <line id="2" lang="ta" x="320" y="10" width="150" height="50" font_color="#ffffff" font_size="40" font_weight="bold">
+    <source>வாலிபர்</source>
+    <translation>Youth</translation>
+  </line>
+  <line id="3" lang="ta" x="480" y="10" width="200" height="30" font_color="#ffffff" font_size="20" font_weight="bold">
+    <source>எழுப்புதல் கூட்டம்</source>
+    <translation>Revival Meeting</translation>
+  </line>
+  <line id="4" lang="ta" x="50" y="100" width="250" height="30" font_color="#ff0000" font_size="20" font_weight="bold">
+    <source>உன் பட்டணத்தின் நிலை என்ன?</source>
+    <translation>What is the state of your city?</translation>
+  </line>
+  <line id="5" lang="ta" x="50" y="140" width="250" height="30" font_color="#ff0000" font_size="20" font_weight="bold">
+    <source>நீ அன்பு வைத்த இயேசுவை அறிந்தாயா?</source>
+    <translation>Do you know the Jesus you love?</translation>
+  </line>
+  <line id="6" lang="en" x="320" y="100" width="50" height="50" font_color="#000000" font_size="40" font_weight="bold">
+    <source>18</source>
+    <translation>18</translation>
+  </line>
+  <line id="7" lang="ta" x="380" y="100" width="100" height="30" font_color="#ff0000" font_size="20" font_weight="bold">
+    <source>ஏப்ரல்</source>
+    <translation>April</translation>
+  </line>
+  <line id="8" lang="ta" x="320" y="150" width="150" height="30" font_color="#000000" font_size="20" font_weight="normal">
+    <source>சனிக்கிழமை</source>
+    <translation>Saturday</translation>
+  </line>
+  <line id="9" lang="en" x="320" y="200" width="50" height="30" font_color="#000000" font_size="20" font_weight="bold">
+    <source>2020</source>
+    <translation>2020</translation>
+  </line>
+  <line id="10" lang="ta" x="50" y="250" width="300" height="30" font_color="#000000" font_size="20" font_weight="bold">
+    <source>மாலை 5 மணி முதல் இரவு 8 மணி வரை</source>
+    <translation>From 5 PM to 8 PM</translation>
+  </line>
+  <line id="11" lang="ta" x="50" y="300" width="300" height="30" font_color="#000000" font_size="15" font_weight="normal">
+    <source>அன்பின் அழைப்பும்</source>
+    <translation>With love's invitation</translation>
+  </line>
+  <line id="12" lang="ta" x="50" y="340" width="300" height="30" font_color="#000000" font_size="15" font_weight="normal">
+    <source>தகோ. மோகன் சி. லாசரஸ்</source>
+    <translation>Th. Mohan C. Lazarus</translation>
+  </line>
+  <line id="13" lang="ta" x="480" y="300" width="300" height="30" font_color="#000000" font_size="20" font_weight="bold">
+    <source>செய்தியும், ஜெபமும்</source>
+    <translation>Message and Prayer</translation>
+  </line>
+  <line id="14" lang="ta" x="480" y="340" width="300" height="30" font_color="#ff0000" font_size="20" font_weight="bold">
+    <source>தகோ. சாம் ஜெபராஜ்</source>
+    <translation>Th. Sam Jebaraj</translation>
+  </line>
+  <line id="15" lang="ta" x="50" y="400" width="400" height="30" font_color="#000000" font_size="15" font_weight="normal">
+    <source>இடம்: FES பள்ளி, முத்தமிழ் நகர், கொடுங்கையூர்.</source>
+    <translation>Location: FES School, Muthamil Nagar, Kodungaiyur.</translation>
+  </line>
+  <line id="16" lang="ta" x="50" y="440" width="400" height="30" font_color="#000000" font_size="15" font_weight="normal">
+    <source>தொடர்பு: 9442885315 / 9840397736</source>
+    <translation>Contact: 9442885315 / 9840397736</translation>
+  </line>
+</document>
+```
+
+
